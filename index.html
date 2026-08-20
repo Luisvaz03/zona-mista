@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zona Mista</title>
+    <link rel="stylesheet" href="INDEX.CSS">
+    <!-- Google Fonts: Montserrat & Inter -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+<body>
+</head>
+
+    <!-- MENU LATERAL -->
+    <div id="overlay" class="overlay"></div>
+
+    <nav id="side-menu" class="side-menu">
+        <form class="box-pesquisa" action="#" method="GET">
+            <input type="text" placeholder="PESQUISAR">
+        </form>
+        <div class="menu-header">
+            <button id="btn-close" class="close-btn">&times;</button>
+        </div>
+        <ul class="menu-links">
+            <li><a href="index.html">HOME</a></li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>NOTÍCIAS</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Internacional</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>FÓRUM</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Inglês</a></li>
+                    <li><a href="#">Futebol Espanhol</a></li>
+                    <li><a href="#">Futebol Francês</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li><a href="Tribuna.html">TRIBUNA</a></li>
+        </ul>
+    </nav>
+
+    <!-- CABEÇALHO DO SITE (Header único e fechado corretamente) -->
+    <header class="header-site">
+        <div class="barra-verde">
+            <div class="container-header">
+                <!-- Hambúrguer + Logo -->
+                <div class="coluna-esquerda">
+                    <button class="btn-hamburguer" id="btn-hamburguer" aria-label="Abrir Menu">
+                        <img src="ICONS/BURGER MENU.svg" alt="Menu" class="img-hamburguer">
+                    </button>
+                    <div class="logo">
+                        <img src="IMAGENS/LOGO ZN.png" alt="Logo" class="img-logo">
+                        <span class="texto-logo">ZONA MISTA</span>
+                    </div>
+                </div>
+
+                <div class="coluna-centro">
+                    <form class="box-pesquisa" action="#" method="GET">
+                        <input type="text" placeholder="PESQUISAR">
+                    </form>
+                </div>
+
+                <div class="coluna-direita">
+                    <button class="btn-icone" aria-label="Notificações">
+                        <img src="ICONS/ALERTA.svg" alt="Notificações" class="img-icone">
+                    </button>
+                    <div class="perfil-container">
+                        <button class="btn-icone" id="btn-perfil" aria-label="Perfil">
+                            <img src="ICONS/PERFIL.svg" alt="Perfil" class="img-icone">
+                        </button>
+
+                        <div id="dropdown-perfil" class="dropdown-perfil">
+                            <ul>
+                                <li><a href="#">O Meu Perfil</a></li>
+                                <li><a href="#">Mensagens</a></li>
+                                <li><a href="#">Notificações</a></li>
+                                <li><a href="#">Configurações</a></li>
+                                <li><a href="#">Estatísticas</a></li>
+                                <li class="divider"></li>
+                                <li><a href="#" class="logout">Terminar Sessão</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BARRA DE NAVEGAÇÃO -->
+        <nav class="barra-navegacao">
+            <div class="container-header">
+                <ul class="lista-menu">
+                    <li class="item-menu">
+                        <a href="index.html">
+                            <img src="ICONS/HOME ICON.svg" alt="" class="icone-menu">
+                            <span>HOME</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Noticias.html">
+                            <img src="ICONS/NEWS.svg" alt="" class="icone-menu">
+                            <span>NOTÍCIAS</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Forum.html">
+                            <img src="ICONS/FORUM ICON.svg" alt="" class="icone-menu">
+                            <span>FÓRUM</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Tribuna.html">
+                            <img src="ICONS/TRIBUNA ICON.svg" alt="" class="icone-menu">
+                            <span>TRIBUNA</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header> <!-- Header fecha exatamente aqui -->
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb-container">
+        <nav class="breadcrumb">
+            <a href="index.html">Home</a>
+        </nav>
+    </div>
+
+    <!-- BARRA DE LIVE SCORES -->
+    <div class="livescores-container">
+        <div class="livescores-wrapper">
+            <div class="card-jogo">
+                <span class="competicao">MUNDIAL 2026</span>
+                <div class="placar">
+                    <img src="https://flagcdn.com/w40/pt.png" class="img-bandeira" alt="Portugal">
+                    <span class="resultado">0-0</span>
+                    <img src="https://flagcdn.com/w40/co.png" class="img-bandeira" alt="Colômbia">
+                </div>
+            </div>
+
+            <div class="card-jogo">
+                <span class="competicao">MUNDIAL 2026</span>
+                <div class="placar">
+                    <img src="https://flagcdn.com/w40/cd.png" class="img-bandeira" alt="Congo">
+                    <span class="resultado">3-1</span>
+                    <img src="https://flagcdn.com/w40/uz.png" class="img-bandeira" alt="Uzbequistão">
+                </div>
+            </div>
+
+            <div class="card-jogo">
+                <span class="competicao">MUNDIAL 2026</span>
+                <div class="placar">
+                    <img src="https://flagcdn.com/w40/eg.png" class="img-bandeira" alt="Egito">
+                    <span class="resultado">1-1</span>
+                    <img src="https://flagcdn.com/w40/ir.png" class="img-bandeira" alt="Irão">
+                </div>
+            </div>
+
+            <div class="bloco-livescores-titulo">
+                LIVE SCORES
+            </div>
+
+            <div class="card-jogo">
+                <span class="competicao">MUNDIAL 2026</span>
+                <div class="placar">
+                    <img src="https://flagcdn.com/w40/nz.png" class="img-bandeira" alt="Nova Zelândia">
+                    <span class="resultado">1-5</span>
+                    <img src="https://flagcdn.com/w40/be.png" class="img-bandeira" alt="Bélgica">
+                </div>
+            </div>
+
+            <div class="card-jogo">
+                <span class="competicao">MUNDIAL 2026</span>
+                <div class="placar">
+                    <img src="https://flagcdn.com/w40/pa.png" class="img-bandeira" alt="Panamá">
+                    <span class="resultado">0-2</span>
+                    <img src="https://flagcdn.com/w40/gb-eng.png" class="img-bandeira" alt="Inglaterra">
+                </div>
+            </div>
+
+            <div class="card-jogo">
+                <span class="competicao">MUNDIAL 2026</span>
+                <div class="placar">
+                    <img src="https://flagcdn.com/w40/hr.png" class="img-bandeira" alt="Croácia">
+                    <span class="resultado">2-1</span>
+                    <img src="https://flagcdn.com/w40/gh.png" class="img-bandeira" alt="Gana">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECÇÃO CONTEÚDO PRINCIPAL (NOTÍCIAS + FÓRUM) -->
+    <main class="conteudo-principal">
+        <!-- COLUNA DA ESQUERDA: NOTÍCIAS -->
+        <div class="coluna-noticias">
+            <a href="noticias.html" class="badge-secao">NOTÍCIAS</a>
+            
+            <div class="noticias-grid">
+                <!-- Notícia Principal -->
+                <article class="noticia-principal">
+    <a href="Bernardo .html" class="link-noticia-principal">
+        <div class="container-img-principal">
+            <img src="IMAGENS/BERNARDO.webp" alt="Bernardo Silva" class="img-noticia-principal">
+        </div>
+        <h3>A ida para o Real Madrid, a "luta constante" e as eliminações que não surpreenderam: o que disse Bernardo Silva</h3>
+    </a>
+</article>
+
+                <div class="noticias-secundarias">
+            <a href="Jude.html" style="text-decoration: none; color: inherit;">
+        <article class="item-noticia-secundaria">
+            <img src="IMAGENS/JUDE.jpg" alt="Jude Bellingham" class="img-thumb">
+            <div class="info-noticia">
+                <h4>Jude Bellingham revela sonho fora do futebol</h4>
+            </div>
+        </article>
+    </a>
+                  <a href="Toronto.html" style="text-decoration: none; color: inherit;">
+    <article class="item-noticia-secundaria">
+        <img src="IMAGENS/TORONTO.jpg" alt="Seleção" class="img-thumb">
+        <div class="info-noticia">
+            <h4>Momento histórico com presença da Seleção</h4>
+        </div>
+    </article>
+</a>
+                   <a href="Eustaquio.html" style="text-decoration: none; color: inherit;">
+    <article class="item-noticia-secundaria">
+        <img src="IMAGENS/EUSTAQUIO.jpg" alt="Eustáquio" class="img-thumb">
+        <div class="info-noticia">
+            <h4>Eustáquio com valorização Mundial</h4>
+        </div>
+    </article>
+</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- FÓRUM -->
+        <div class="coluna-forum">
+            <div class="forum-header">
+                <a href="forum.html" class="badge-secao">FORUM</a>
+                <div class="forum-online">
+                    <span>Online 45</span>
+                    <span class="icone-user">👤</span>
+                </div>
+            </div>
+
+            <div class="forum-lista">
+                <div class="card-forum">
+                    <img src="IMAGENS/AVATAR 1.png" alt="Avatar" class="avatar-forum">
+                    <div class="conteudo-forum">
+                        <div class="topo-card-forum">
+                            <span class="username-forum">Scouse_Vibe</span>
+                            <span class="categoria-forum">FUTEBOL INGLÊS</span>
+                        </div>
+                        <p class="texto-forum">Jogar em Anfield à noite é um pesadelo...</p>
+                    </div>
+                </div>
+
+                <div class="card-forum">
+                    <img src="IMAGENS/AVATAR 2.png" alt="Avatar" class="avatar-forum">
+                    <div class="conteudo-forum">
+                        <div class="topo-card-forum">
+                            <span class="username-forum">Beticos_1907</span>
+                            <span class="categoria-forum">FUTEBOL ESPANHOL</span>
+                        </div>
+                        <p class="texto-forum">Na La Liga, qualquer deslocação ao sul...</p>
+                    </div>
+                </div>
+
+                <div class="card-forum">
+                    <img src="IMAGENS/AVATAR 3.png" alt="Avatar" class="avatar-forum">
+                    <div class="conteudo-forum">
+                        <div class="topo-card-forum">
+                            <span class="username-forum">Central_Marafado</span>
+                            <span class="categoria-forum">FUTEBOL NACIONAL</span>
+                        </div>
+                        <p class="texto-forum">Esta arbitragem no fim de semana foi surreal...</p>
+                    </div>
+                </div>
+
+                <div class="card-forum">
+                    <img src="IMAGENS/AVATAR 4.png" alt="Avatar" class="avatar-forum">
+                    <div class="conteudo-forum">
+                        <div class="topo-card-forum">
+                            <span class="username-forum">ClutchTime_</span>
+                            <span class="categoria-forum">NBA</span>
+                        </div>
+                        <p class="texto-forum">O Brunson é classe pura. Liderança do caraças nestes Knicks</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-simples">
+        <div class="container-contatos">
+            <div class="item-contato">
+                <img src="ICONS/MAIL ICON.svg" alt="Email" class="icone-rodape">
+                <span>ZonaMista@gmail.com</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/TWITTER.svg" alt="X" class="icone-rodape">
+                <span>@ZONAMISTA</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/PHONE.svg" alt="WhatsApp" class="icone-rodape">
+                <span>934673915</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="BTN HUMB.js"></script>
+</body>
+</html>

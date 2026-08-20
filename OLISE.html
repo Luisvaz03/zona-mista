@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIBUNA-Voz da Bancada</title>
+    <link rel="stylesheet" href="INDEX.CSS">
+    <link rel="stylesheet" href="ARTIGO_SEMANA.CSS">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- OVERLAY E MENU LATERAL -->
+    <div id="overlay" class="overlay"></div>
+
+    <nav id="side-menu" class="side-menu">
+        <form class="box-pesquisa" action="#" method="GET">
+            <input type="text" placeholder="PESQUISAR">
+        </form>
+        <div class="menu-header">
+            <button id="btn-close" class="close-btn">&times;</button>
+        </div>
+        <ul class="menu-links">
+            <li><a href="index.html">HOME</a></li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>NOTÍCIAS</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Internacional</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>FÓRUM</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Inglês</a></li>
+                    <li><a href="#">Futebol Espanhol</a></li>
+                    <li><a href="#">Futebol Francês</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li><a href="Tribuna.html">TRIBUNA</a></li>
+        </ul>
+    </nav>
+
+    <!-- CABEÇALHO COMPLETO -->
+    <header class="header-site">
+        <div class="barra-verde">
+            <div class="container-header">
+                <div class="coluna-esquerda">
+                    <button class="btn-hamburguer" id="btn-hamburguer" aria-label="Abrir Menu">
+                        <img src="ICONS/BURGER MENU.svg" alt="Menu" class="img-hamburguer">
+                    </button>
+                    <div class="logo">
+                        <img src="IMAGENS/LOGO ZN.png" alt="Logo" class="img-logo">
+                        <span class="texto-logo">ZONA MISTA</span>
+                    </div>
+                </div>
+
+                <div class="coluna-centro">
+                    <form class="box-pesquisa" action="#" method="GET">
+                        <input type="text" placeholder="PESQUISAR">
+                    </form>
+                </div>
+
+                <div class="coluna-direita">
+                    <button class="btn-icone" aria-label="Notificações">
+                        <img src="ICONS/ALERTA.svg" alt="Notificações" class="img-icone">
+                    </button>
+                    <div class="perfil-container">
+                        <button class="btn-icone" id="btn-perfil" aria-label="Perfil">
+                            <img src="ICONS/PERFIL.svg" alt="Perfil" class="img-icone">
+                        </button>
+                        <div id="dropdown-perfil" class="dropdown-perfil">
+                            <ul>
+                                <li><a href="#">O Meu Perfil</a></li>
+                                <li><a href="#">Mensagens</a></li>
+                                <li><a href="#">Notificações</a></li>
+                                <li><a href="#">Configurações</a></li>
+                                <li><a href="#">Estatísticas</a></li>
+                                <li class="divider"></li>
+                                <li><a href="#" class="logout">Terminar Sessão</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BARRA DE NAVEGAÇÃO -->
+        <nav class="barra-navegacao">
+            <div class="container-header">
+                <ul class="lista-menu">
+                    <li class="item-menu">
+                        <a href="index.html">
+                            <img src="ICONS/HOME ICON.svg" alt="" class="icone-menu">
+                            <span>HOME</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Noticias.html">
+                            <img src="ICONS/NEWS.svg" alt="" class="icone-menu">
+                            <span>NOTÍCIAS</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Forum.html">
+                            <img src="ICONS/FORUM ICON.svg" alt="" class="icone-menu">
+                            <span>FÓRUM</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Tribuna.html">
+                            <img src="ICONS/TRIBUNA ICON.svg" alt="" class="icone-menu">
+                            <span>TRIBUNA</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb-container">
+        <nav class="breadcrumb">
+            <a href="index.html">HOME</a> &rarr; 
+            <a href="Tribuna.html">TRIBUNA</a> &rarr; 
+            <span>OLISE</span>
+        </nav>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="pagina-noticia-container">
+        
+        <!-- COLUNA ESQUERDA (FICHA DO UTILIZADOR) -->
+        <div class="coluna-noticia-esquerda">
+            <div class="container-img-noticia">
+                <img src="IMAGENS/OLISE.png" alt="@TacticalOlise_10" class="img-autor-tribuna">
+            </div>
+
+            <div class="ficha-autor">
+                <p><strong>Perfil do Utilizador</strong></p>
+                <p><strong>Username:</strong> @TacticalOlise_10</p>
+                <p><strong>Data de Registo:</strong> Janeiro de 2022</p>
+                <p><strong>Nível / Estatuto no Fórum:</strong> Senior Member / "Olheiro de Sofá"</p>
+                <p><strong>N.º de Mensagens:</strong> 2.890</p>
+                <p><strong>Equipa do Coração:</strong> Futebol Técnico / Entusiasta da Ligue 1 e Bundesliga</p>
+            </div>
+        </div>
+
+        <!-- COLUNA DIREITA (TEXTO DA VOZ DE BANCADA) -->
+        <div class="coluna-noticia-direita">
+            <h1 class="titulo-noticia">
+                Michael Olise: Candidato à Bola de Ouro?
+            </h1>
+            <div class="bloco-declaracao">
+                <p class="resposta">
+                    Michael Olise deixou definitivamente de ser apenas uma promessa talentosa para se afirmar de forma indiscutível como um dos jogadores mais criativos, desequilibradores e decisivos do futebol europeu atual. A sua ascensão meteórica e consistência exibicional ao mais alto nível elevam-no a um patamar superior, levantando uma questão inevitável entre analistas e adeptos: poderá o internacional francês aspirar legitimamente ao topo individual do futebol mundial e à conquista da Bola de Ouro?
+                </p>
+                <p class="resposta">
+                    Uma análise mais profunda ao seu rendimento permite identificar três pilares fundamentais que sustentam esta candidatura de peso. Em primeiro lugar, destaca-se a sua soberba dimensão tática e o seu improviso desconcertante, combinando na perfeição a visão de jogo cirúrgica de um médio ofensivo clássico com a vertigem explosiva de um extremo moderno. Em segundo lugar, o seu impacto estrondoso nos grandes palcos europeus evidencia uma capacidade rara para carregar a equipa às costas em noites de máxima exigência na Liga dos Campeões. Por último, reflete-se uma notável maturação mental, visível na serenidade da tomada de decisão sob pressão e na crescente liderança técnica que assume em campo.
+                </p>
+                <p class="resposta">
+                    Naturalmente, o caminho para o prémio máximo do futebol mundial exige consistência extrema e conquistas coletivas de relevo. Se Olise mantiver esta bitola de regularidade exibicional e traduzir o seu enorme talento e impacto individual em títulos de prestígio pelo seu clube e seleção, a Bola de Ouro deixará de ser uma mera miragem distante para se transformar numa inevitável certeza.
+                </p>
+            </div>
+        </div>
+
+        <!-- COMENTÁRIOS -->
+        <section class="secao-comentarios">
+            <h3>Deixa o teu comentário</h3>
+            <form class="form-comentario" action="#" method="POST">
+                <input type="text" placeholder="Escreve aqui o teu comentário..." class="input-comentario" required>
+                <button type="submit" class="btn-enviar-comentario">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-simples">
+        <div class="container-contatos">
+            <div class="item-contato">
+                <img src="ICONS/MAIL ICON.svg" alt="Email" class="icone-rodape">
+                <span>ZonaMista@gmail.com</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/TWITTER.svg" alt="X" class="icone-rodape">
+                <span>@ZONAMISTA</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/PHONE.svg" alt="WhatsApp" class="icone-rodape">
+                <span>934673915</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="BTN HUMB.js"></script>
+</body>
+</html>

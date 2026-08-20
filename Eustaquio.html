@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eustáquio - Zona Mista</title>
+    <link rel="stylesheet" href="INDEX.CSS">
+    <link rel="stylesheet" href="NOTICIA_BERNARDO.CSS">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- OVERLAY E MENU LATERAL -->
+    <div id="overlay" class="overlay"></div>
+
+    <nav id="side-menu" class="side-menu">
+        <form class="box-pesquisa" action="#" method="GET">
+            <input type="text" placeholder="PESQUISAR">
+        </form>
+        <div class="menu-header">
+            <button id="btn-close" class="close-btn">&times;</button>
+        </div>
+        <ul class="menu-links">
+            <li><a href="index.html">HOME</a></li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>NOTÍCIAS</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Internacional</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>FÓRUM</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Inglês</a></li>
+                    <li><a href="#">Futebol Espanhol</a></li>
+                    <li><a href="#">Futebol Francês</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li><a href="Tribuna.html">TRIBUNA</a></li>
+        </ul>
+    </nav>
+
+    <!-- CABEÇALHO COMPLETO -->
+    <header class="header-site">
+        <div class="barra-verde">
+            <div class="container-header">
+                <div class="coluna-esquerda">
+                    <button class="btn-hamburguer" id="btn-hamburguer" aria-label="Abrir Menu">
+                        <img src="ICONS/BURGER MENU.svg" alt="Menu" class="img-hamburguer">
+                    </button>
+                    <div class="logo">
+                        <img src="IMAGENS/LOGO ZN.png" alt="Logo" class="img-logo">
+                        <span class="texto-logo">ZONA MISTA</span>
+                    </div>
+                </div>
+
+                <div class="coluna-centro">
+                    <form class="box-pesquisa" action="#" method="GET">
+                        <input type="text" placeholder="PESQUISAR">
+                    </form>
+                </div>
+
+                <div class="coluna-direita">
+                    <button class="btn-icone" aria-label="Notificações">
+                        <img src="ICONS/ALERTA.svg" alt="Notificações" class="img-icone">
+                    </button>
+                    <div class="perfil-container">
+                        <button class="btn-icone" id="btn-perfil" aria-label="Perfil">
+                            <img src="ICONS/PERFIL.svg" alt="Perfil" class="img-icone">
+                        </button>
+                        <div id="dropdown-perfil" class="dropdown-perfil">
+                            <ul>
+                                <li><a href="#">O Meu Perfil</a></li>
+                                <li><a href="#">Mensagens</a></li>
+                                <li><a href="#">Notificações</a></li>
+                                <li><a href="#">Configurações</a></li>
+                                <li><a href="#">Estatísticas</a></li>
+                                <li class="divider"></li>
+                                <li><a href="#" class="logout">Terminar Sessão</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BARRA DE NAVEGAÇÃO -->
+        <nav class="barra-navegacao">
+            <div class="container-header">
+                <ul class="lista-menu">
+                    <li class="item-menu">
+                        <a href="index.html">
+                            <img src="ICONS/HOME ICON.svg" alt="" class="icone-menu">
+                            <span>HOME</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Noticias.html">
+                            <img src="ICONS/NEWS.svg" alt="" class="icone-menu">
+                            <span>NOTÍCIAS</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Forum.html">
+                            <img src="ICONS/FORUM ICON.svg" alt="" class="icone-menu">
+                            <span>FÓRUM</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Tribuna.html">
+                            <img src="ICONS/TRIBUNA ICON.svg" alt="" class="icone-menu">
+                            <span>TRIBUNA</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb-container">
+        <nav class="breadcrumb">
+            <a href="index.html">HOME</a> &rarr; 
+            <a href="Noticias.html">NOTÍCIAS</a> &rarr; 
+            <span>EUSTAQUIO</span>
+        </nav>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="pagina-noticia-container">
+        
+        <!-- COLUNA ESQUERDA -->
+        <div class="coluna-noticia-esquerda">
+            <h1 class="titulo-noticia">
+                Valorização de Eustaquio no Mundial
+            </h1>
+
+            <div class="container-img-noticia">
+                <img src="IMAGENS/EUSTAQUIO.jpg" alt="Stephen Eustáquio" class="img-noticia-destaque">
+            </div>
+
+            <div class="bloco-declaracao">
+                <h2>Expectativas do Porto</h2>
+                <p class="resposta">
+                    Internamente, a direção azul e branca congratula-se com a valorização de um dos pilares do plantel, garantindo que o jogador continua totalmente focado nos objetivos desportivos do clube. Com o mercado atento, Eustáquio consolida-se não apenas como um elemento chave no presente do FC Porto, mas também como um dos ativos mais valiosos do futebol canadiano à escala global.
+                </p>
+            </div>
+        </div>
+
+        <!-- COLUNA DIREITA -->
+        <div class="coluna-noticia-direita">
+            <div class="bloco-declaracao">
+                <h2>Eustaquio no Mundial</h2>
+                <p class="resposta">
+                    O médio do FC Porto, Stephen Eustáquio, está a viver um dos momentos mais altos da sua carreira, vendo a sua cotação internacional atingir valores recorde. Após uma sequência de exibições marcantes, tanto ao serviço dos dragões como na seleção canadiana, o internacional de 29 anos estabeleceu-se como uma das figuras em maior ascensão no panorama futebolístico mundial.
+                </p>
+                <p class="resposta">
+                    A evolução tática e a consistência no miolo do terreno não passaram despercebidas aos principais observadores europeus. Plataformas especializadas em mercado de transferências já atualizaram a sua avaliação em alta, refletindo o interesse crescente de vários clubes das principais ligas europeias.
+                </p>
+            </div>
+        </div>
+
+        <!-- COMENTÁRIOS -->
+        <section class="secao-comentarios">
+            <h3>Deixa o teu comentário</h3>
+            <form class="form-comentario" action="#" method="POST">
+                <input type="text" placeholder="" class="input-comentario" required>
+                <button type="submit" class="btn-enviar-comentario">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-simples">
+        <div class="container-contatos">
+            <div class="item-contato">
+                <img src="ICONS/MAIL ICON.svg" alt="Email" class="icone-rodape">
+                <span>ZonaMista@gmail.com</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/TWITTER.svg" alt="X" class="icone-rodape">
+                <span>@ZONAMISTA</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/PHONE.svg" alt="WhatsApp" class="icone-rodape">
+                <span>934673915</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="BTN HUMB.js"></script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toronto - Zona Mista</title>
+    <link rel="stylesheet" href="INDEX.CSS">
+    <link rel="stylesheet" href="NOTICIA_BERNARDO.CSS">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- OVERLAY E MENU LATERAL -->
+    <div id="overlay" class="overlay"></div>
+
+    <nav id="side-menu" class="side-menu">
+        <form class="box-pesquisa" action="#" method="GET">
+            <input type="text" placeholder="PESQUISAR">
+        </form>
+        <div class="menu-header">
+            <button id="btn-close" class="close-btn">&times;</button>
+        </div>
+        <ul class="menu-links">
+            <li><a href="index.html">HOME</a></li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>NOTÍCIAS</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Internacional</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>FÓRUM</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Inglês</a></li>
+                    <li><a href="#">Futebol Espanhol</a></li>
+                    <li><a href="#">Futebol Francês</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li><a href="Tribuna.html">TRIBUNA</a></li>
+        </ul>
+    </nav>
+
+    <!-- CABEÇALHO COMPLETO -->
+    <header class="header-site">
+        <div class="barra-verde">
+            <div class="container-header">
+                <div class="coluna-esquerda">
+                    <button class="btn-hamburguer" id="btn-hamburguer" aria-label="Abrir Menu">
+                        <img src="ICONS/BURGER MENU.svg" alt="Menu" class="img-hamburguer">
+                    </button>
+                    <div class="logo">
+                        <img src="IMAGENS/LOGO ZN.png" alt="Logo" class="img-logo">
+                        <span class="texto-logo">ZONA MISTA</span>
+                    </div>
+                </div>
+
+                <div class="coluna-centro">
+                    <form class="box-pesquisa" action="#" method="GET">
+                        <input type="text" placeholder="PESQUISAR">
+                    </form>
+                </div>
+
+                <div class="coluna-direita">
+                    <button class="btn-icone" aria-label="Notificações">
+                        <img src="ICONS/ALERTA.svg" alt="Notificações" class="img-icone">
+                    </button>
+                    <div class="perfil-container">
+                        <button class="btn-icone" id="btn-perfil" aria-label="Perfil">
+                            <img src="ICONS/PERFIL.svg" alt="Perfil" class="img-icone">
+                        </button>
+                        <div id="dropdown-perfil" class="dropdown-perfil">
+                            <ul>
+                                <li><a href="#">O Meu Perfil</a></li>
+                                <li><a href="#">Mensagens</a></li>
+                                <li><a href="#">Notificações</a></li>
+                                <li><a href="#">Configurações</a></li>
+                                <li><a href="#">Estatísticas</a></li>
+                                <li class="divider"></li>
+                                <li><a href="#" class="logout">Terminar Sessão</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BARRA DE NAVEGAÇÃO -->
+        <nav class="barra-navegacao">
+            <div class="container-header">
+                <ul class="lista-menu">
+                    <li class="item-menu">
+                        <a href="index.html">
+                            <img src="ICONS/HOME ICON.svg" alt="" class="icone-menu">
+                            <span>HOME</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Noticias.html">
+                            <img src="ICONS/NEWS.svg" alt="" class="icone-menu">
+                            <span>NOTÍCIAS</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Forum.html">
+                            <img src="ICONS/FORUM ICON.svg" alt="" class="icone-menu">
+                            <span>FÓRUM</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Tribuna.html">
+                            <img src="ICONS/TRIBUNA ICON.svg" alt="" class="icone-menu">
+                            <span>TRIBUNA</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb-container">
+        <nav class="breadcrumb">
+            <a href="index.html">HOME</a> &rarr; 
+            <a href="Noticias.html">NOTÍCIAS</a> &rarr; 
+            <span>TORONTO</span>
+        </nav>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="pagina-noticia-container">
+        
+        <!-- COLUNA ESQUERDA -->
+        <div class="coluna-noticia-esquerda">
+            <h1 class="titulo-noticia">
+                Momento histórico com presença da Seleção
+            </h1>
+
+            <div class="container-img-noticia">
+                <img src="IMAGENS/TORONTO.jpg" alt="Adeptos em Toronto" class="img-noticia-destaque">
+            </div>
+
+            <div class="bloco-declaracao">
+                <h2>O retorno da seleção</h2>
+                <p class="resposta">
+                    "É uma oportunidade única vê-los jogar aqui em Toronto, numa comunidade tão grande como é a portuguesa. É realmente fantástico para esta comunidade ver esta seleção, recheada de talento e de valores, mais de perto", disse.
+                </p>
+                <p class="resposta">
+                    A seleção portuguesa regressa a Toronto 31 anos depois da última presença na cidade.
+                </p>
+            </div>
+        </div>
+
+        <!-- COLUNA DIREITA -->
+        <div class="coluna-noticia-direita">
+            <div class="bloco-declaracao">
+                <h2>Portugalidade em Toronto</h2>
+                <p class="resposta">
+                    A comunidade portuguesa de Toronto encara a presença da seleção de futebol na cidade, para o duelo do Mundial 2026 com a Croácia, como um momento histórico para uma das maiores comunidades lusas da diáspora.
+                </p>
+                <p class="resposta">
+                    "Para nós, é realmente um dia especial. Ficamos contentes não com o resultado, mas com a oportunidade de ver Portugal de perto", afirmou à Lusa Tony Fonseca, antigo internacional português e antigo diretor técnico da Federação Canadiana de Futebol (Canada Soccer).
+                </p>
+                <p class="resposta">
+                    Radicado no Canadá desde 1999 e atualmente diretor de futebol da Associação de Futebol da Região de York (a norte de Toronto), organismo que reúne cerca de 42 mil atletas registados e 25 clubes, Fonseca considerou que, apesar da curta permanência da equipa em Toronto, o impacto da visita será significativo para os emigrantes portugueses.
+                </p>
+            </div>
+        </div>
+
+        <!-- COMENTÁRIOS -->
+        <section class="secao-comentarios">
+            <h3>Deixa o teu comentário</h3>
+            <form class="form-comentario" action="#" method="POST">
+                <input type="text" placeholder="" class="input-comentario" required>
+                <button type="submit" class="btn-enviar-comentario">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-simples">
+        <div class="container-contatos">
+            <div class="item-contato">
+                <img src="ICONS/MAIL ICON.svg" alt="Email" class="icone-rodape">
+                <span>ZonaMista@gmail.com</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/TWITTER.svg" alt="X" class="icone-rodape">
+                <span>@ZONAMISTA</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/PHONE.svg" alt="WhatsApp" class="icone-rodape">
+                <span>934673915</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="BTN HUMB.js"></script>
+</body>
+</html>

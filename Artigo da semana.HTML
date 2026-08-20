@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artigo da Semana - LeBron James - Zona Mista</title>
+    <link rel="stylesheet" href="INDEX.CSS">
+    <link rel="stylesheet" href="ARTIGO_SEMANA.CSS">
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- OVERLAY E MENU LATERAL -->
+    <div id="overlay" class="overlay"></div>
+
+    <nav id="side-menu" class="side-menu">
+        <form class="box-pesquisa" action="#" method="GET">
+            <input type="text" placeholder="PESQUISAR">
+        </form>
+        <div class="menu-header">
+            <button id="btn-close" class="close-btn">&times;</button>
+        </div>
+        <ul class="menu-links">
+            <li><a href="index.html">HOME</a></li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>NOTÍCIAS</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Internacional</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>FÓRUM</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Inglês</a></li>
+                    <li><a href="#">Futebol Espanhol</a></li>
+                    <li><a href="#">Futebol Francês</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li><a href="Tribuna.html">TRIBUNA</a></li>
+        </ul>
+    </nav>
+
+    <!-- CABEÇALHO COMPLETO -->
+    <header class="header-site">
+        <div class="barra-verde">
+            <div class="container-header">
+                <div class="coluna-esquerda">
+                    <button class="btn-hamburguer" id="btn-hamburguer" aria-label="Abrir Menu">
+                        <img src="ICONS/BURGER MENU.svg" alt="Menu" class="img-hamburguer">
+                    </button>
+                    <div class="logo">
+                        <img src="IMAGENS/LOGO ZN.png" alt="Logo" class="img-logo">
+                        <span class="texto-logo">ZONA MISTA</span>
+                    </div>
+                </div>
+
+                <div class="coluna-centro">
+                    <form class="box-pesquisa" action="#" method="GET">
+                        <input type="text" placeholder="PESQUISAR">
+                    </form>
+                </div>
+
+                <div class="coluna-direita">
+                    <button class="btn-icone" aria-label="Notificações">
+                        <img src="ICONS/ALERTA.svg" alt="Notificações" class="img-icone">
+                    </button>
+                    <div class="perfil-container">
+                        <button class="btn-icone" id="btn-perfil" aria-label="Perfil">
+                            <img src="ICONS/PERFIL.svg" alt="Perfil" class="img-icone">
+                        </button>
+                        <div id="dropdown-perfil" class="dropdown-perfil">
+                            <ul>
+                                <li><a href="#">O Meu Perfil</a></li>
+                                <li><a href="#">Mensagens</a></li>
+                                <li><a href="#">Notificações</a></li>
+                                <li><a href="#">Configurações</a></li>
+                                <li><a href="#">Estatísticas</a></li>
+                                <li class="divider"></li>
+                                <li><a href="#" class="logout">Terminar Sessão</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BARRA DE NAVEGAÇÃO -->
+        <nav class="barra-navegacao">
+            <div class="container-header">
+                <ul class="lista-menu">
+                    <li class="item-menu">
+                        <a href="index.html">
+                            <img src="ICONS/HOME ICON.svg" alt="" class="icone-menu">
+                            <span>HOME</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Noticias.html">
+                            <img src="ICONS/NEWS.svg" alt="" class="icone-menu">
+                            <span>NOTÍCIAS</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Forum.html">
+                            <img src="ICONS/FORUM ICON.svg" alt="" class="icone-menu">
+                            <span>FÓRUM</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Tribuna.html">
+                            <img src="ICONS/TRIBUNA ICON.svg" alt="" class="icone-menu">
+                            <span>TRIBUNA</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb-container">
+        <nav class="breadcrumb">
+            <a href="index.html">HOME</a> &rarr; 
+            <a href="Tribuna.html">TRIBUNA</a> &rarr; 
+            <span>ARTIGO DA SEMANA</span>
+        </nav>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="pagina-noticia-container">
+        
+        <!-- COLUNA ESQUERDA (FICHA DO AUTOR) -->
+        <div class="coluna-noticia-esquerda">
+            <div class="container-img-noticia">
+                <img src="IMAGENS/LUCAS BARRETO.png" alt="Lucas Barreto" class="img-autor-tribuna">
+            </div>
+
+            <div class="ficha-autor">
+                <p><strong>Nome Profissional:</strong> Lucas Barreto</p>
+                <p><strong>Idade:</strong> 34 anos</p>
+                <p><strong>Cargo/Profissão:</strong> Analista Sénior de Basquetebol e Insider da NBA</p>
+                <p><strong>Experiência e Créditos:</strong></p>
+                <ul>
+                    <li>Ex-correspondente em solo americano (Boston e Los Angeles) para grandes redes de desporto europeias e brasileiras.</li>
+                    <li>Fundador e principal voz do podcast "The Sixth Man Corner".</li>
+                    <li>Membro votante credenciado em prémios oficiais da NBA em duas temporadas passadas.</li>
+                    <li>Especialista reconhecido em decifrar os bastidores da agência Klutch Sports (de Rich Paul).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- COLUNA DIREITA (TEXTO DO ARTIGO) -->
+        <div class="coluna-noticia-direita">
+            <h1 class="titulo-noticia">
+                A Procura Pelo Quinto Anel: O Tabuleiro de LeBron James na Free Agency
+            </h1>
+<div class="bloco-declaracao">
+                <p class="resposta">
+                    Com quatro títulos da NBA conquistados ao serviço de Miami Heat, Cleveland Cavaliers e Los Angeles Lakers, LeBron James há muito que garantiu o seu lugar no panteão dos maiores do desporto. No entanto, o seu presente continua a ser movido por uma obsessão muito clara: o quinto anel de campeão.
+                </p>
+                <p class="resposta">
+                    Igualar marcas de lendas como Kobe Bryant e Magic Johnson, e aproximar-se dos seis títulos de Michael Jordan, é mais do que uma questão de números. Trata-se de coroar uma carreira sem precedentes com o capítulo final perfeito. Em plena terceira década ao mais alto nível, esta perseguição transforma-se numa corrida fascinante contra o tempo, onde LeBron continua a desafiar a física para se manter na elite do basquetebol mundial.
+                </p>
+                <p class="resposta">
+                    Hoje, essa conquista exige tanto de inteligência tática e liderança como de força física. A transição para um papel de facilitador de elite e a gestão criteriosa do seu corpo durante a época regular tornaram-se cruciais para chegar com frescura máxima à exigência dos playoffs.
+                </p>
+                <p class="resposta">
+                    Além disso, o cenário da Free Agency apresenta um xadrez complexo. A escolha do próximo destino (ou a permanência com garantias de reforços de peso) envolve analisar a flexibilidade salarial do franchise, a profundidade do banco e a capacidade de competir de imediato contra potências emergentes na liga.
+                </p>
+                <p class="resposta">
+                    Com o fator familiar também no centro da equação e a influência da Klutch Sports nos bastidores, cada movimento na offseason será milimetricamente calculado. LeBron não procura apenas jogar mais um ano; procura a janela exata que lhe permita erguer o troféu Larry O'Brien pela quinta vez.
+                </p>
+            </div>
+           
+        </div>
+
+        <!-- COMENTÁRIOS -->
+        <section class="secao-comentarios">
+            <h3>Deixa o teu comentário</h3>
+            <form class="form-comentario" action="#" method="POST">
+                <input type="text" placeholder="Escreve aqui o teu comentário..." class="input-comentario" required>
+                <button type="submit" class="btn-enviar-comentario">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-simples">
+        <div class="container-contatos">
+            <div class="item-contato">
+                <img src="ICONS/MAIL ICON.svg" alt="Email" class="icone-rodape">
+                <span>ZonaMista@gmail.com</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/TWITTER.svg" alt="X" class="icone-rodape">
+                <span>@ZONAMISTA</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/PHONE.svg" alt="WhatsApp" class="icone-rodape">
+                <span>934673915</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="BTN HUMB.js"></script>
+</body>
+</html>

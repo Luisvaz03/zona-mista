@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enviar o Meu Texto - Zona Mista</title>
+
+    <!-- Google Fonts: Montserrat & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="INDEX.CSS">
+    <link rel="stylesheet" href="Enviar_Texto.css">
+</head>
+<body>
+    <div id="overlay" class="overlay"></div>
+
+    <nav id="side-menu" class="side-menu">
+        <form class="box-pesquisa" action="#" method="GET">
+            <input type="text" placeholder="PESQUISAR">
+        </form>
+        <div class="menu-header">
+            <button id="btn-close" class="close-btn">&times;</button>
+        </div>
+        <ul class="menu-links">
+            <li><a href="index.html">HOME</a></li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>NOTÍCIAS</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Internacional</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li class="has-submenu">
+                <div class="submenu-toggle">
+                    <span>FÓRUM</span>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <ul class="submenu">
+                    <li><a href="#">Futebol Nacional</a></li>
+                    <li><a href="#">Futebol Inglês</a></li>
+                    <li><a href="#">Futebol Espanhol</a></li>
+                    <li><a href="#">Futebol Francês</a></li>
+                    <li><a href="#">NBA</a></li>
+                    <li><a href="#">NFL</a></li>
+                </ul>
+            </li>
+            <li><a href="Tribuna.html">TRIBUNA</a></li>
+        </ul>
+    </nav>
+
+    <!-- CABEÇALHO COMPLETO -->
+    <header class="header-site">
+        <div class="barra-verde">
+            <div class="container-header">
+                
+                <!-- Hambúrguer + Logo -->
+                <div class="coluna-esquerda">
+                    <button class="btn-hamburguer" id="btn-hamburguer" aria-label="Abrir Menu">
+                        <img src="ICONS/BURGER MENU.svg" alt="Menu" class="img-hamburguer">
+                    </button>
+                    <div class="logo">
+                        <img src="IMAGENS/LOGO ZN.png" alt="Logo" class="img-logo">
+                        <span class="texto-logo">ZONA MISTA</span>
+                    </div>
+                </div>
+
+                <div class="coluna-centro">
+                    <form class="box-pesquisa" action="#" method="GET">
+                        <input type="text" placeholder="PESQUISAR">
+                    </form>
+                </div>
+
+                <div class="coluna-direita">
+                    <button class="btn-icone" aria-label="Notificações">
+                        <img src="ICONS/ALERTA.svg" alt="Notificações" class="img-icone">
+                    </button>
+                    <div class="perfil-container">
+                        <button class="btn-icone" id="btn-perfil" aria-label="Perfil">
+                            <img src="ICONS/PERFIL.svg" alt="Perfil" class="img-icone">
+                        </button>
+
+                        <div id="dropdown-perfil" class="dropdown-perfil">
+                            <ul>
+                                <li><a href="#">O Meu Perfil</a></li>
+                                <li><a href="#">Mensagens</a></li>
+                                <li><a href="#">Notificações</a></li>
+                                <li><a href="#">Configurações</a></li>
+                                <li><a href="#">Estatísticas</a></li>
+                                <li class="divider"></li>
+                                <li><a href="#" class="logout">Terminar Sessão</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="barra-navegacao">
+            <div class="container-header">
+                <ul class="lista-menu">
+                    <li class="item-menu">
+                        <a href="index.html">
+                            <img src="ICONS/HOME ICON.svg" alt="" class="icone-menu">
+                            <span>HOME</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Noticias.html">
+                            <img src="ICONS/NEWS.svg" alt="" class="icone-menu">
+                            <span>NOTÍCIAS</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Forum.html">
+                            <img src="ICONS/FORUM ICON.svg" alt="" class="icone-menu">
+                            <span>FÓRUM</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="Tribuna.html">
+                            <img src="ICONS/TRIBUNA ICON.svg" alt="" class="icone-menu">
+                            <span>TRIBUNA</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB / NAVEGAÇÃO -->
+    <div class="breadcrumb-container">
+        <nav class="breadcrumb">
+            <a href="index.html">HOME</a>
+            <span>&rarr;</span>
+            <a href="Tribuna.html">TRIBUNA</a>
+            
+            </a>
+            <span>&rarr;</span>
+            <span class="pagina-atual">ENVIAR O MEU TEXTO</span>
+        </nav>
+    </div>
+
+    <!-- ÁREA PRINCIPAL DO FORMULÁRIO -->
+    <main class="container-enviar-texto">
+        
+        <!-- ÁREA DO FORMULÁRIO (Adicionado o ID areaFormulario) -->
+        <div id="areaFormulario">
+            <h2>ESCREVE O TEU TEXTO:</h2>
+
+            <!-- Caixa de Alerta / Erro / Sucesso -->
+            <div id="mensagemAlerta" class="mensagem-alerta" style="display: none;"></div>
+
+            <form id="formTribuna" action="#" method="POST" enctype="multipart/form-data">
+                
+                <!-- Área de Texto -->
+                <textarea id="caixaTexto" class="caixa-texto-artigo" placeholder="Escreve aqui a tua crónica..." maxlength="5000"></textarea>
+                
+                <!-- Contador de Caracteres -->
+                <div id="contadorCaracteres" class="contador-caracteres">0 / 5000 caracteres</div>
+
+                <!-- Grupo Adicionar Ficheiro -->
+                <div class="grupo-upload">
+                    <label for="input-ficheiro" class="btn-adicionar-ficheiro">
+                        ADICIONAR FICHEIRO
+                    </label>
+                    <input type="file" id="input-ficheiro" accept=".pdf,.doc,.docx,.txt,image/*" style="display: none;">
+                    <span id="nome-ficheiro" class="nome-ficheiro-selecionado"></span>
+                </div>
+
+                <!-- Botão Enviar -->
+                <div class="grupo-enviar">
+                    <button type="submit" class="btn-submeter">Enviar</button>
+                </div>
+
+            </form>
+        </div>
+
+        <!-- ÁREA DE SUCESSO (Agora dentro do Main!) -->
+        <div id="areaSucesso" class="container-sucesso" style="display: none;">
+            <h1>OBRIGADO, O TEU TEXTO SERÁ AVALIADO.</h1>
+            <div class="icone-check">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5 13L9 17L19 7" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-simples">
+        <div class="container-contatos">
+            <div class="item-contato">
+                <img src="ICONS/MAIL ICON.svg" alt="Email" class="icone-rodape">
+                <span>ZonaMista@gmail.com</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/TWITTER.svg" alt="X" class="icone-rodape">
+                <span>@ZONAMISTA</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/PHONE.svg" alt="WhatsApp" class="icone-rodape">
+                <span>934673915</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS (Garante que o nome do ficheiro JS corresponde exatamente ao teu) -->
+    <script src="BTN HUMB.js"></script>
+    <script src="Enviar_Texto.js"></script>
+</body>
+</html>

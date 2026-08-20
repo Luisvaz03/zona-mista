@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zona Mista - Notícias</title>
+        <link rel="stylesheet" href="INDEX.CSS">
+
+    <link rel="stylesheet" href="Noticias.css">
+    <link rel="stylesheet" href="Estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header-site">
+        <div class="barra-verde">
+            <div class="container-header">
+                
+                <div class="coluna-esquerda">
+                    <button class="btn-hamburguer" aria-label="Abrir Menu">
+                        <img src="ICONS/BURGER MENU.svg" alt="Menu" class="img-hamburguer">
+                    </button>
+                    <div class="logo">
+                        <img src="IMAGENS/LOGO ZN.png" alt="Logo" class="img-logo">
+                        <span class="texto-logo">ZONA MISTA</span>
+                    </div>
+                </div>
+
+                <div class="coluna-centro">
+                    <form class="box-pesquisa" action="#" method="GET">
+                        <input type="text" placeholder="PESQUISAR">
+                    </form>
+                </div>
+
+                <div class="coluna-direita">
+                    <button class="btn-icone" aria-label="Notificações">
+                        <img src="ICONS/ALERTA.svg" alt="Sino" class="img-icone">
+                    </button>
+                    <button class="btn-icone" aria-label="Perfil">
+                        <img src="ICONS/PERFIL.svg" alt="Perfil" class="img-icone">
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- NAVEGAÇÃO -->
+        <nav class="barra-navegacao">
+            <div class="container-header">
+                <ul class="lista-menu">
+                    <li class="item-menu">
+                        <a href="index.html">
+                            <img src="ICONS/HOME ICON.svg" alt="" class="icone-menu">
+                            <span>HOME</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="noticias.html">
+                            <img src="ICONS/NEWS.svg" alt="" class="icone-menu">
+                            <span>NOTÍCIAS</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="forum.html">
+                            <img src="ICONS/FORUM ICON.svg" alt="" class="icone-menu">
+                            <span>FÓRUM</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="tribuna.html">
+                            <img src="ICONS/TRIBUNA ICON.svg" alt="" class="icone-menu">
+                            <span>TRIBUNA</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb-container">
+        <nav class="breadcrumb">
+            <a href="index.html">HOME</a>
+            <span>&rarr;</span>
+            <span class="pagina-atual">NOTÍCIAS</span>
+        </nav>
+    </div>
+
+    <!-- PÁGINA DE NOTÍCIAS-->
+    <main class="container-pagina-noticias">
+        
+        <!-- F. NACIONAL -->
+        <section class="bloco-categoria">
+            <a href="#" class="badge-secao">F. NACIONAL</a>
+            <div class="categoria-grid">
+                <article class="noticia-destaque">
+                    <img src="IMAGENS/LENGLET.webp" alt="Lenglet no Benfica" class="img-destaque">
+                    <h3>Lenglet no Benfica</h3>
+                </article>
+                <div class="lista-secundarias-cat">
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/FARIOLI.jpg" alt="Porto" class="img-thumb">
+                        <div class="info-noticia"><h4>Porto começa a pré época</h></div>
+                    </article>
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/sPORTING.webp" alt="Sporting" class="img-thumb">
+                        <div class="info-noticia"><h4>Novo emblema do Sporting</h4></div>
+                    </article>
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/WIND.webp" alt="Braga" class="img-thumb">
+                        <div class="info-noticia"><h4>Jonas Wind no Braga</h4></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!--F. INTERNACIONAL -->
+        <section class="bloco-categoria">
+            <a href="#" class="badge-secao">F. INTERNACIONAL</a>
+            <div class="categoria-grid">
+                <article class="noticia-destaque">
+                    <img src="IMAGENS/harry.webp" alt="Harry Kane" class="img-destaque">
+                    <h3>"Super Harry"</h3>
+                </article>
+                <div class="lista-secundarias-cat">
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/frança.avif" alt="França" class="img-thumb">
+                        <div class="info-noticia"><h4>França esmaga a Suécia</h4></div>
+                    </article>
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/mexico.jpg" alt="México" class="img-thumb">
+                        <div class="info-noticia"><h4>VIVA A MEXICO!!</h4></div>
+                    </article>
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/KOEMAN.jpg" alt="Koeman" class="img-thumb">
+                        <div class="info-noticia"><h4>Koeman fora da seleção</h4></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECÇÃO 3: NBA -->
+        <section class="bloco-categoria">
+            <a href="#" class="badge-secao">NBA</a>
+            <div class="categoria-grid">
+                <article class="noticia-destaque">
+                    <img src="IMAGENS/BRON CURRY NEWS.webp" alt="Lebron e Curry" class="img-destaque">
+                    <h3>Lebron e Curry ?</h3>
+                </article>
+                <div class="lista-secundarias-cat">
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/KAWHI.jpg" alt="Kawhi" class="img-thumb">
+                        <div class="info-noticia"><h4>Kawhi Leonard volta a casa</h4></div>
+                    </article>
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/KESSLER.webp" alt="Lakers" class="img-thumb">
+                        <div class="info-noticia"><h4>Walker Kessler nos Lakers</h4></div>
+                    </article>
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/MITCH.jpg" alt="Celtics" class="img-thumb">
+                        <div class="info-noticia"><h4>Mitch assina com os Celtics</h4></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECÇÃO 4: NFL -->
+        <section class="bloco-categoria">
+            <a href="#" class="badge-secao">NFL</a>
+            <div class="categoria-grid">
+                <article class="noticia-destaque">
+                    <img src="IMAGENS/Kelce.jpg" alt="Casamento" class="img-destaque">
+                    <h3>Casamento do ano</h3>
+                </article>
+                <div class="lista-secundarias-cat">
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/Murray.webp" alt="Murray" class="img-thumb">
+                        <div class="info-noticia"><h4>Murray na fase de aprendizagem</h4></div>
+                    </article>
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/aiyuk.jpg" alt="Aiyuk" class="img-thumb">
+                        <div class="info-noticia"><h4>Aiyuk em auto-destruição</h4></div>
+                    </article>
+                    <article class="item-noticia-secundaria">
+                        <img src="IMAGENS/donald.jpg" alt="Aaron Donald" class="img-thumb">
+                        <div class="info-noticia"><h4>Aaron Donald de volta?</h4></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-simples">
+        <div class="container-contatos">
+            <div class="item-contato">
+                <img src="ICONS/MAIL ICON.svg" alt="Email" class="icone-rodape">
+                <span>ZonaMista@gmail.com</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/TWITTER.svg" alt="X" class="icone-rodape">
+                <span>@ZONAMISTA</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/PHONE.svg" alt="WhatsApp" class="icone-rodape">
+                <span>934673915</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zona Mista - Fórum</title>
+    <link rel="stylesheet" href="FORUM.CSS">
+    <link rel="stylesheet" href="Estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header-site">
+        <div class="barra-verde">
+            <div class="container-header">
+                
+                <div class="coluna-esquerda">
+                    <button class="btn-hamburguer" aria-label="Abrir Menu">
+                        <img src="ICONS/BURGER MENU.svg" alt="Menu" class="img-hamburguer">
+                    </button>
+                    <div class="logo">
+                        <img src="IMAGENS/LOGO ZN.png" alt="Logo" class="img-logo">
+                        <span class="texto-logo">ZONA MISTA</span>
+                    </div>
+                </div>
+
+                <div class="coluna-centro">
+                    <form class="box-pesquisa" action="#" method="GET">
+                        <input type="text" placeholder="PESQUISAR">
+                    </form>
+                </div>
+
+                <div class="coluna-direita">
+                    <button class="btn-icone" aria-label="Notificações">
+                        <img src="ICONS/ALERTA.svg" alt="Sino" class="img-icone">
+                    </button>
+                    <button class="btn-icone" aria-label="Perfil">
+                        <img src="ICONS/PERFIL.svg" alt="Perfil" class="img-icone">
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- NAVEGAÇÃO -->
+        <nav class="barra-navegacao">
+            <div class="container-header">
+                <ul class="lista-menu">
+                    <li class="item-menu">
+                        <a href="index.html">
+                            <img src="ICONS/HOME ICON.svg" alt="" class="icone-menu">
+                            <span>HOME</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="noticias.html">
+                            <img src="ICONS/NEWS.svg" alt="" class="icone-menu">
+                            <span>NOTÍCIAS</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="forum.html">
+                            <img src="ICONS/FORUM ICON.svg" alt="" class="icone-menu">
+                            <span>FÓRUM</span>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="tribuna.html">
+                            <img src="ICONS/TRIBUNA ICON.svg" alt="" class="icone-menu">
+                            <span>TRIBUNA</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb-container">
+        <nav class="breadcrumb">
+            <a href="index.html">HOME</a>
+            <span>&rarr;</span>
+            <span class="pagina-atual">FÓRUM</span>
+        </nav>
+    </div>
+
+    <!-- ESTRUTURA PRINCIPAL DO FÓRUM (3 COLUNAS) -->
+    <main class="container-pagina-forum">
+        
+        <!-- REGRAS -->
+       <aside class="coluna-regras">
+    <h2 class="titulo-seccao">REGRAS</h2>
+    
+    <div class="card-regras">
+        <p>1-Respeita as opiniões</p>
+        <p>2-Sem spam ou ofensas</p>
+        <p>3-Sem Conteúdo Ilegal</p>
+        <p>4-Mantém o Foco no Tema</p>
+    </div>
+</aside>
+
+<!--TÓPICOS -->
+<section class="coluna-topicos">
+    <div class="topicos-header">
+        <h2 class="titulo-seccao">TÓPICOS</h2>
+        <button class="btn-novo-topico">+Criar novo tópico</button>
+    </div>
+            <div class="lista-topicos">
+
+                
+                <div class="card-topico">
+                    <div class="info-topico">
+                        <h2>NBA</h2>
+                        <img src="IMAGENS/NBA_Logo.svg.webp" alt="NBA" class="icone-topico">
+                    </div>
+                    <div class="meta-topico">
+                        <span class="label-meta">Última mensagem</span>
+                        <span class="data-meta">Hoje</span>
+                        <span class="hora-meta">18:00</span>
+                    </div>
+                </div>
+
+                <div class="card-topico">
+                    <div class="info-topico">
+                        <h2>FUTEBOL NACIONAL</h2>
+                        <img src="IMAGENS/Flag_of_Portugal_(official).svg.webp" class="icone-topico bandeira" alt="Portugal">
+                    </div>
+                    <div class="meta-topico">
+                        <span class="label-meta">Última mensagem</span>
+                        <span class="data-meta">Hoje</span>
+                        <span class="hora-meta">17:58</span>
+                    </div>
+                </div>
+
+                <div class="card-topico">
+                    <div class="info-topico">
+                        <h2>FUTEBOL INGLÊS</h2>
+                       <img src="IMAGENS/Flag_of_England.svg.webp" class="icone-topico bandeira" alt="England">
+                    </div>
+                    <div class="meta-topico">
+                        <span class="label-meta">Última mensagem</span>
+                        <span class="data-meta">Hoje</span>
+                        <span class="hora-meta">17:55</span>
+                    </div>
+                </div>
+
+                <div class="card-topico">
+                    <div class="info-topico">
+                        <h2>FUTEBOL FRANÇÊS</h2>
+             <img src="IMAGENS/frança. FLAGavif.png" class="icone-topico bandeira" alt="England">                   
+                     </div>
+                    <div class="meta-topico">
+                        <span class="label-meta">Última mensagem</span>
+                        <span class="data-meta">Hoje</span>
+                        <span class="hora-meta">17:51</span>
+                    </div>
+                </div>
+
+                <div class="card-topico">
+                    <div class="info-topico">
+                        <h2>FUTEBOL ESPANHOL</h2>
+                      <img src="IMAGENS/Flag-Spain.webp" class="icone-topico bandeira" alt="England">
+                    </div>
+                    <div class="meta-topico">
+                        <span class="label-meta">Última mensagem</span>
+                        <span class="data-meta">Ontem</span>
+                        <span class="hora-meta">17:48</span>
+                    </div>
+                </div>
+
+                <div class="card-topico">
+                    <div class="info-topico">
+                        <h2>NFL</h2>
+                        <img src="IMAGENS/NFL LOGO.png" alt="NFL" class="icone-topico">
+                    </div>
+                    <div class="meta-topico">
+                        <span class="label-meta">Última mensagem</span>
+                        <span class="data-meta">Ontem</span>
+                        <span class="hora-meta">17:44</span>
+                    </div>
+                    
+                </div>
+
+            </div>
+        </section>
+
+        <!--STATS + LIVE -->
+        <aside class="coluna-sidebar-forum">
+            
+            <div class="box-online-stats">
+                <div class="titulo-online">
+                    <img src="ICONS/PERFIL.svg" alt="" class="icone-online">
+                    <span>Online</span>
+                </div>
+                <div class="numero-online">85</div>
+                <div class="detalhe-online">
+                    <p>👥60 Registrados</p>
+                    <p>👤25 Anonimos</p>
+                </div>
+            </div>
+
+            <div class="box-live-feed">
+                <div class="badge-secao badge-live">LIVE ((•))</div>
+                
+                <div class="forum-lista">
+                    
+                    <div class="card-forum">
+                        <img src="IMAGENS/AVATAR 1.png" alt="Avatar" class="avatar-forum">
+                        <div class="conteudo-forum">
+                            <div class="topo-card-forum">
+                                <span class="username-forum">Scouse_Vibe</span>
+                                <span class="categoria-forum">FUTEBOL INGLÊS</span>
+                            </div>
+                            <p class="texto-forum">Jogar em Anfield à noite é um pesadelo...</p>
+                        </div>
+                    </div>
+
+                    <div class="card-forum">
+                        <img src="IMAGENS/AVATAR 2.png" alt="Avatar" class="avatar-forum">
+                        <div class="conteudo-forum">
+                            <div class="topo-card-forum">
+                                <span class="username-forum">Beticos_1907</span>
+                                <span class="categoria-forum">FUTEBOL ESPANHOL</span>
+                            </div>
+                            <p class="texto-forum">Na La Liga, qualquer deslocação ao sul...</p>
+                        </div>
+                    </div>
+
+                    <div class="card-forum">
+                        <img src="IMAGENS/AVATAR 3.png" alt="Avatar" class="avatar-forum">
+                        <div class="conteudo-forum">
+                            <div class="topo-card-forum">
+                                <span class="username-forum">Central_Marafado</span>
+                                <span class="categoria-forum">FUTEBOL NACIONAL</span>
+                            </div>
+                            <p class="texto-forum">Esta arbitragem no fim de semana foi surreal...</p>
+                        </div>
+                    </div>
+
+                    <div class="card-forum">
+                        <img src="IMAGENS/AVATAR 4.png" alt="Avatar" class="avatar-forum">
+                        <div class="conteudo-forum">
+                            <div class="topo-card-forum">
+                                <span class="username-forum">ClutchTime_</span>
+                                <span class="categoria-forum">NBA</span>
+                            </div>
+                            <p class="texto-forum">O Brunson é classe pura. Liderança do caraças nestes Knicks</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-simples">
+        <div class="container-contatos">
+            <div class="item-contato">
+                <img src="ICONS/MAIL ICON.svg" alt="Email" class="icone-rodape">
+                <span>ZonaMista@gmail.com</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/TWITTER.svg" alt="X" class="icone-rodape">
+                <span>@ZONAMISTA</span>
+            </div>
+
+            <div class="item-contato">
+                <img src="ICONS/PHONE.svg" alt="WhatsApp" class="icone-rodape">
+                <span>934673915</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

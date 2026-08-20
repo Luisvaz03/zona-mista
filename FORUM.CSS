@@ -1,0 +1,494 @@
+/* --- ESTILOS GERAIS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;          
+    font-weight: 400;         
+    line-height: 1.5;
+    color: #333333;
+}
+
+/* H1 - Títulos das Páginas */
+h1, .titulo-pagina {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    font-weight: 700;        
+}
+
+/* H2 - Títulos de Secções */
+h2, .titulo-secao {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 22px;
+    font-weight: 700;        
+}
+
+/* H3 - Títulos de Artigos e Posts */
+h3, .titulo-artigo {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 500;         /* Inter Medium */
+}
+
+/* UI Labels & Metadados */
+.ui-label, .meta-dados, .data-post, .categoria-forum, .username-forum {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 400;         /* Inter Regular */
+}
+/* --- HEADER / BARRA VERDE --- */
+.barra-verde {
+    background-color: #5d7c66;
+    padding: 10px 20px;
+    width: 100%;
+}
+
+.barra-verde .container-header {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.coluna-esquerda {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: flex-start;
+}
+
+.coluna-centro {
+    flex: 2;
+    display: flex;
+    justify-content: center;
+}
+
+.coluna-direita {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Botões, Logo e Pesquisa */
+.btn-hamburguer {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.img-hamburguer {
+    width: 24px;
+    height: 24px;
+    filter: invert();
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.img-logo {
+    height: 28px;
+    width: auto;
+    object-fit: contain;
+}
+
+.texto-logo {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+.box-pesquisa {
+    width: 100%;
+    max-width: 400px;
+}
+
+.box-pesquisa input {
+    width: 100%;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 2px;
+    background-color: #dcdcdc;
+    font-size: 0.85rem;
+    outline: none;
+    color: #333333;
+}
+
+.box-pesquisa input::placeholder {
+    color: #777777;
+}
+
+.btn-icone {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px;
+}
+
+.img-icone {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    filter: invert(100%);
+}
+
+/* --- BARRA DE NAVEGAÇÃO --- */
+.barra-navegacao {
+    padding: 10px 0;
+    width: 100%;
+}
+
+.barra-navegacao .container-header {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.lista-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.item-menu a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    text-decoration: none;
+    color: #000000;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.icone-menu {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.item-menu a:hover {
+    opacity: 0.8;
+    filter: invert(45%) sepia(20%) saturate(800%) hue-rotate(90deg) brightness(90%);
+    transform: translateY(-2px);
+}
+
+/* --- BREADCRUMB --- */
+.breadcrumb-container {
+    width: 100%;
+    margin-top: 15px;
+    padding-left: 20px;
+    border-bottom: 1px solid #1f1e1e;
+    font-weight: bold;
+}
+
+.breadcrumb {
+    font-size: 1.2rem;
+    color: #050505;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.breadcrumb a {
+    color: #000000;
+    text-decoration: none;
+    transition: color 0.2s;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.breadcrumb a:hover {
+    color: #5d7c66;
+    text-decoration: underline;
+}
+
+/* --- LIVE SCORES --- */
+.livescores-container {
+    width: 100%;
+    margin-top: 15px;
+    padding: 0 20px;
+}
+
+.livescores-wrapper {
+    display: flex;
+    align-items: stretch;
+    border: 1px solid #333333;
+    background-color: #ffffff;
+    width: 100%;
+}
+
+.card-jogo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 4px;
+    border-right: 1px solid #333333;
+    text-align: center;
+}
+
+.card-jogo .competicao {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #333333;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+}
+
+.placar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.placar .resultado {
+    font-weight: bold;
+    font-size: 1rem;
+    color: #000000;
+}
+
+.bloco-livescores-titulo {
+    background-color: #5d7c66;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 0 18px;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    border-left: 1px solid #333333;
+    border-right: 1px solid #333333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-jogo:last-child {
+    border-right: none;
+}
+/* --- PÁGINA DO FÓRUM DEDICADA --- */
+.container-pagina-forum {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+/* Regras */
+.coluna-regras {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: stretch;
+    text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+.card-regras {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.topicos-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+.btn-novo-topico {
+    background-color: #2b4331;
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.btn-novo-topico:hover {
+    transform: scale(1.04);
+}
+
+.lista-topicos {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card-topico {
+    border: 1px solid #777777;
+    border-radius: 12px;
+    padding: 12px 20px;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-topico {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.info-topico h2 {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #111111;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.info-topico h2:hover {
+    color: #377556;
+    transition: color 0.2s ease-in-out;
+    cursor: pointer;
+    transform: scale(1.04);
+}
+
+.icone-topico {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+}
+
+.icone-topico.bandeira {
+    height: 20px;
+}
+
+.meta-topico {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-size: 0.75rem;
+    color: #222222;
+}
+
+.label-meta {
+    font-size: 0.65rem;
+    color: #555555;
+}
+
+.data-meta, .hora-meta {
+    font-weight: bold;
+}
+
+.coluna-sidebar-forum {
+    flex: 0 0 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.box-online-stats {
+    border: 1.5px solid #333;
+    padding: 10px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.titulo-online {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.icone-online {
+    width: 20px;
+    height: 20px;
+}
+
+.numero-online {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin: 4px 0;
+}
+
+.detalhe-online p {
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin: 2px 0;
+    text-align: left;
+}
+
+.badge-live {
+    background-color: #5d7c66;
+    margin-bottom: 10px;
+}
+
+/* --- FOOTER SIMPLES --- */
+.rodape-simples {
+    background-color: #5d7c66;
+    width: 100%;
+    padding: 12px 0;
+    margin-top: auto;
+}
+
+.container-contatos {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-contato {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.icone-rodape {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}

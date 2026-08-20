@@ -1,0 +1,200 @@
+/* ==========================================
+   1. ESTRUTURA GLOBAL E FOOTER NO FUNDO (Sticky Footer)
+   ========================================== */
+html {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+}
+
+/* O main expande para ocupar o espaço disponível e empurra o footer */
+main.container-enviar-texto {
+    flex: 1 0 auto;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+footer.rodape-simples {
+    flex-shrink: 0;
+    width: 100%;
+}
+
+/* ==========================================
+   2. TÍTULOS E ESTRUTURA DO FORMULÁRIO
+   ========================================== */
+#areaFormulario {
+    width: 100%;
+}
+
+#areaFormulario h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: #000000;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================
+   3. CAIXAS DE ALERTA E ERRO (DENTRO DO SITE)
+   ========================================== */
+.mensagem-alerta {
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.alerta-erro {
+    background-color: #ffe5e5;
+    color: #d32f2f;
+    border: 1px solid #f5c6c6;
+}
+
+.alerta-aviso {
+    background-color: #fff4e5;
+    color: #663c00;
+    border: 1px solid #ffe0b2;
+}
+
+/* ==========================================
+   4. CAMPO DE TEXTO E CONTADOR
+   ========================================== */
+.caixa-texto-artigo {
+    width: 100%;
+    height: 250px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: #333;
+    resize: vertical;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s ease-in-out;
+}
+
+.caixa-texto-artigo:focus {
+    border-color: #486e58; /* Verde Zona Mista ao focar */
+}
+
+.contador-caracteres {
+    text-align: right;
+    font-size: 12px;
+    color: #777;
+    margin-top: 6px;
+    margin-bottom: 25px;
+}
+
+/* ==========================================
+   5. BOTÕES (UPLOAD DE FICHEIRO E ENVIAR)
+   ========================================== */
+.grupo-upload {
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-adicionar-ficheiro {
+    display: inline-block;
+    background-color: #2b603d;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-adicionar-ficheiro:hover {
+    background-color: #0f4d2c;
+    transform: scale(1.04);
+}
+
+.nome-ficheiro-selecionado {
+    font-size: 13px;
+    color: #486e58;
+    font-weight: 500;
+}
+
+.grupo-enviar {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-submeter {
+    background-color: #0f4d2c;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-submeter:hover {
+    background-color: #385745;
+    transform: scale(1.04);
+}
+
+
+/* ==========================================
+   6. ECRÃ DE SUCESSO 
+   ========================================== */
+.container-sucesso {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.container-sucesso h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: #000000;
+    margin-bottom: 35px;
+    letter-spacing: 0.5px;
+}
+
+/* Quadrado Verde Arredondado com o Visto */
+.icone-check {
+    width: 140px;
+    height: 140px;
+    background-color: #38d66b; /* Verde brilhante */
+    border-radius: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.icone-check svg {
+    width: 70px;
+    height: 70px;
+}

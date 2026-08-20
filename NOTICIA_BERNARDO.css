@@ -1,0 +1,115 @@
+/* --- ESTRUTURA DA PÁGINA NOTÍCIA --- */
+.pagina-noticia-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Força sempre 2 colunas iguais */
+    gap: 30px;
+    align-items: start;
+    flex: 1 0 auto;
+    width: 100%;
+}
+
+/* --- COLUNA ESQUERDA --- */
+.coluna-noticia-esquerda {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.titulo-noticia {
+    font-size: 1.60rem;
+    font-weight: bold;
+    color: #1a1a1a;
+    line-height: 1.3;
+    margin: 0;
+}
+.container-img-noticia {
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.img-noticia-destaque {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* --- COLUNA DIREITA (ALINHAMENTO AUTOMÁTICO) --- */
+.coluna-noticia-direita {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100%;
+    /* O truque: este flex/margin alinha com o topo da imagem independentemente da resolução */
+padding-top: 85px;}
+
+/* --- DECLARAÇÕES E TEXTOS --- */
+.bloco-declaracao h2 {
+    font-size: 1.45rem;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 6px;
+}
+
+.bloco-declaracao .pergunta {
+    font-size: 1.20rem;
+    color: #222121;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.bloco-declaracao .resposta {
+    font-size: 1.20rem;
+    color: #1a1a1a;
+    line-height: 1.4;
+}
+
+/* --- COMENTÁRIOS --- */
+.secao-comentarios {
+    grid-column: 1 / -1;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.secao-comentarios h3 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+.form-comentario {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.input-comentario {
+    width: 100%;
+    height: 38px;
+    border: 1px solid #777777;
+    border-radius: 4px;
+    padding: 0 12px;
+    font-size: 0.9rem;
+    outline: none;
+    background-color: #ffffff;
+}
+
+.btn-enviar-comentario {
+    background-color: #1e3b2b;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 8px 30px;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+}
